@@ -1,0 +1,10 @@
+
+__pycache__/
+venv/
+.venv/
+.env
+*.csv
+*.pth
+dataset_by_disease/
+processed_features/
+audio_and_txt_files/
